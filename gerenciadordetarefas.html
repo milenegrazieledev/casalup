@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Casal Up — Tarefas</title>
+  <link rel="stylesheet" href="gerenciadordetarefas.css">
+</head>
+
+<body>
+  <header>
+    <h1>NOSSAS TAREFAS</h1>
+    <p class="note">Notificações só disparam enquanto a aba estiver aberta — o navegador pedirá permissão.</p>
+    <nav>
+      <a href="dashboard.html">Menu</a>
+      <a href="gerenciadordetarefas.html">Tarefas</a>
+      <a href="gerenciadordefinanças.html">Finanças</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="board">
+
+    <section class="column" data-partner="partner1">
+      <div class="col-head">
+        <h2>💙 Parceiro</h2>
+        <div class="controls">
+          <button class="show-archives-btn" data-target="partner1">Arquivadas</button>
+        </div>
+      </div>
+
+      <form class="task-form" data-partner="partner1">
+        <div class="form-row">
+          <input type="text" name="text" placeholder="Nova tarefa..." required />
+          <input type="date" name="date" />
+          <input type="time" name="time" />
+          <div class="small-row full">
+            <label class="checkbox"><input type="checkbox" name="urgent" /> Urgente</label>
+            <label class="checkbox"><input type="checkbox" name="notify" /> Notificar</label>
+            <button class="add-btn" type="submit">Adicionar</button>
+          </div>
+        </div>
+      </form>
+
+      <ul class="tasks" id="list-partner1"></ul>
+
+      <div class="archive hidden" id="archive-partner1" style="display:none;">
+        <h4>Arquivadas</h4>
+        <div class="archive-list" id="arch-list-partner1"></div>
+      </div>
+    </section>
+
+
+    <section class="column" data-partner="partner2">
+      <div class="col-head">
+        <h2>💖 Parceira</h2>
+        <div class="controls">
+          <button class="show-archives-btn" data-target="partner2">Arquivadas</button>
+        </div>
+      </div>
+
+      <form class="task-form" data-partner="partner2">
+        <div class="form-row">
+          <input type="text" name="text" placeholder="Nova tarefa..." required />
+          <input type="date" name="date" />
+          <input type="time" name="time" />
+          <div class="small-row full">
+            <label class="checkbox"><input type="checkbox" name="urgent" /> Urgente</label>
+            <label class="checkbox"><input type="checkbox" name="notify" /> Notificar</label>
+            <button class="add-btn" type="submit">Adicionar</button>
+          </div>
+        </div>
+      </form>
+
+      <ul class="tasks" id="list-partner2"></ul>
+
+      <div class="archive" id="archive-partner2" style="display:none;">
+        <h4>Arquivadas</h4>
+        <div class="archive-list" id="arch-list-partner2"></div>
+      </div>
+    </section>
+  </main>
+
+  <p class="footer-note">Dica: arraste tarefas entre as colunas para trocar responsabilidades. Tarefas feitas podem ser arquivadas.</p>
+
+  <script src="gerenciadoretarefas.js"></script>
+</body>
+</html>

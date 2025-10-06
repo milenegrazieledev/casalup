@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Casal Up — Finanças</title>
+  <link rel="stylesheet" href="gerenciadordefinanças.css">
+</head>
+<body>
+  <header>
+    <h1>NOSSAS FINANÇAS</h1>
+    <nav>
+      <a href="dashboard.html">Menu</a>
+      <a href="gerenciadordetarefas.html">Tarefas</a>
+      <a href="gerenciadordefinanças.html">Finanças</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="finance-board">
+    <section class="add-expense">
+      <h2>Nova Despesa</h2>
+      <form id="expense-form">
+        <input type="text" name="name" placeholder="Nome da despesa" required />
+        <input type="number" name="value" placeholder="Valor R$" step="0.01" required />
+        <input type="date" name="due" placeholder="Data de vencimento" required />
+        <select name="responsible">
+          <option value="partner1">💙 Parceiro</option>
+          <option value="partner2">💖 Parceira</option>
+        </select>
+        <input type="number" name="installments" placeholder="Parcelas" min="1" value="1" />
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <section class="finance-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Despesa</th>
+            <th>Valor</th>
+            <th>Responsável</th>
+            <th>Jan</th>
+            <th>Fev</th>
+            <th>Mar</th>
+            <th>Abr</th>
+            <th>Mai</th>
+            <th>Jun</th>
+            <th>Jul</th>
+            <th>Ago</th>
+            <th>Set</th>
+            <th>Out</th>
+            <th>Nov</th>
+            <th>Dez</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="expense-list">
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <p class="footer-note">Dica: clique nos checkboxes para marcar como paga, você também pode editar ou excluir despesas.</p>
+
+  <script src="gerenciadordefinanças.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+:root{
+  --bg: linear-gradient(135deg,#f04c10f3,#ff6f91,#ffc75f);
+  --text:#fff;
+  --card:#000000;
+  --accent:#f3f6f8;
+  --btn:#110105;
+  --paid:#d6f7d6;
+  --overdue:#ffe6e6;
+}
+
+body{
+  margin:0;
+  font-family:Inter,"Segoe UI",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  padding:20px;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items: center;
+  gap:10px;
+}
+header h1{
+  margin:0;
+  font-size:20px;
+  letter-spacing:0.2px;
+  color:#fff;
+}
+
+header nav a{
+  color:#fff;
+  margin:0 5px;
+  text-decoration:none;
+  font-weight:normal
+}
+
+.finance-board{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  margin-top:20px;
+}
+
+.add-expense form{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.add-expense input, .add-expense select, .add-expense button{
+  padding:8px 10px;
+  border-radius:6px;
+  border:none;
+  font-size:14px;
+}
+
+.add-expense button{
+  background:var(--btn);
+  color:#fff;
+  cursor:pointer;
+}
+
+.finance-table table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  color:#000;
+  border-radius:8px;
+  overflow:hidden;
+}
+
+.finance-table th, .finance-table td{
+  border:1px solid #ddd;
+  padding:6px;
+  text-align:center;
+  font-size:13px;
+}
+
+.finance-table th{
+  background:#eee;
+  font-weight:600;
+}
+
+td input[type=checkbox]{
+  transform:scale(1.2);
+  cursor:pointer;
+}
+
+.actions-btns button{
+  margin:0 2px;
+  padding:4px 6px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.actions-btns .edit-btn{ background:#6b5cff; color:#fff; }
+.actions-btns .delete-btn{ background:#e03a3a; color:#fff; }
+
+.paid{ background:var(--paid);}
+.overdue{ background:var(--overdue);}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casal Up — Perfil</title>
+  <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+  <header>
+    <h1>👩‍❤️‍👨 Perfil do Casal</h1>
+    <nav>
+      <a href="dashboard.html">Menu</a>
+      <a href="gerenciadordetarefas.html">Tarefas</a>
+      <a href="gerenciadorfinancas.html">Finanças</a>
+      <a href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="profile-container">
+    <section class="profile-card">
+      <div class="profile-photo">
+        <img id="profileImage" src="../img/default-profile.png" alt="Foto de perfil">
+        <input type="file" id="uploadPhoto" accept="image/*">
+      </div>
+
+      <form id="profileForm">
+        <label>💙 Nome Parceiro</label>
+        <input type="text" id="partner1Name" placeholder="Nome do parceiro">
+
+        <label>💖 Nome Parceira</label>
+        <input type="text" id="partner2Name" placeholder="Nome da parceira">
+
+        <label>📧 E-mail</label>
+        <input type="email" id="email" placeholder="email@exemplo.com">
+
+        <label>🔒 Nova Senha</label>
+        <input type="password" id="newPassword" placeholder="Nova senha">
+
+        <label>🔒 Confirmar Senha</label>
+        <input type="password" id="confirmPassword" placeholder="Confirmar senha">
+
+        <button type="submit">Salvar Alterações</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="perfil.js"></script>
+</body>
+</html>

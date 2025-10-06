@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(5deg, #66ccff, #012d42);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: -0,1%;
+}
+
+.titulo {
+  font-size: 3em;
+  color: #f5eff3;
+  text-shadow: 0 0 5px #ff66cc, 0 0 30px #66ccff;
+}
+
+.descricao {
+  font-size: 1.2em;
+  margin: 30px auto;
+  width: 60%;
+}
+
+.pink { color: #ff66cc; }
+.blue { color: #66ccff; }
+
+.login-box {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #000b1163;
+  display: inline-block;
+  margin-bottom: 200px;
+}
+
+.login-box input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  width: 80%;
+  font-size: 1em;
+}
+
+.login-box button {
+  background: linear-gradient(90deg, #ff6f91, #f3829cc0, #ff6f91);
+  border: none;
+  padding: 12px;
+  width: 80%;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 10px #66ccff;
+}
+
+.navbar h1 {
+  color: #ff66cc;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  color: #66ccff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.painel {
+  margin-top: 50px;
+    text-align: center; 
+} 
